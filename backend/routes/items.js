@@ -10,7 +10,7 @@ router.post('/', async (req, res) => {
     const savedItem = await newItem.save();
     res.status(201).json(savedItem);
   } catch (err) {
-    res.status(400).json({ error: err.message });
+    res.status(400).json({ error: err.message });git push -u origin main
   }
 });
 
